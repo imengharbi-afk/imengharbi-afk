@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Imen
 
-<!--
-**imengharbi-afk/imengharbi-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Business Intelligence student at Polytech Sousse (Tunisia). I work with Power BI, Python (Pandas), Flask, Oracle and Talend ETL, and I also build Android apps in Kotlin.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Lamma Bnina](https://github.com/imengharbi-afk/LammaBnina): Android app (Kotlin, Firebase Auth) presenting Tunisian dishes with their recipes and a calories calculator.
+
+## Skills
+
+Power BI, DAX, Python (Pandas), Flask, Oracle, Talend ETL, Kotlin
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/imen-gharbi-a559653aa/)
