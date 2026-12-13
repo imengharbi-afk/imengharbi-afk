@@ -9,7 +9,11 @@ Third-year Business Intelligence student at Polytech Sousse (Tunisia). I work wi
 - [Enterprise BI Portfolio System](https://github.com/imengharbi-afk/Enterprise-BI-Portfolio-System): Summer internship project at LEONI (Flask, Oracle, Power BI) — web app to track project portfolios and Quality Gates with e-mail escalation, plus a Power BI dashboard.
 - [Airline Satisfaction](https://github.com/imengharbi-afk/airline-satisfaction-bi): Power BI dashboard on passenger satisfaction (Kaggle data).
 - [PetStyle](https://github.com/imengharbi-afk/PetStyle): Static website for a pet shop (HTML, CSS), published with GitHub Pages.
-    
+  
+## Video & Marketing
+- **Biwaï Shops**: online survey (62 responses) and a 4-minute AI-assisted animated video (academic project). Video link in my CV.
+- **Funkiz Donuts**: marketing study and a 56-second video ad (team of 4). Video link in my CV.
+      
 ## Skills
 
 Power BI, DAX, Python (Pandas), Flask, Oracle, Talend ETL, Kotlin
