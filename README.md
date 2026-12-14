@@ -11,12 +11,16 @@ Third-year Business Intelligence student at Polytech Sousse (Tunisia), with hand
 - [PetStyle](https://github.com/imengharbi-afk/petstyle-ecommerce): E-commerce platform for a pet shop (PHP, MySQL, HTML, CSS, JavaScript): catalogue, cart, orders and admin dashboard. Rebuilt version of an academic project.
   
 ## Video & Marketing
+
 - **Biwaï Shops**: online survey (62 responses) and a 4-minute AI-assisted animated video (academic project). Video link in my CV.
 - **Funkiz Donuts**: marketing study and a 56-second video ad (team of 4). Video link in my CV.
       
 ## Skills
 
-Power BI, DAX, Python (Pandas), Flask, Oracle, Talend ETL, Kotlin
+* BI & Analytics: Power BI, DAX, Power Query, SQL, RFM Analysis
+* Data Engineering: Oracle, MySQL, Talend ETL, Data Warehousing
+* Programming: Python (Pandas), JavaScript, PHP, Kotlin
+* Development: Flask, Android Development, Firebase
 
 ## Contact
 
