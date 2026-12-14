@@ -16,7 +16,7 @@ endobj
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ]
+/Annots [ 4 0 R 5 0 R 6 0 R ]
 /Contents 9 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Parent 2 0 R
@@ -38,7 +38,7 @@ endobj
 /URI (mailto\072imen\056gharbi\100polytechnicien\056tn)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 212.38465 769.1826 334.19895 779.8626 ]
+/Rect [ 175.22715 769.1826 297.04145 779.8626 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -51,7 +51,7 @@ endobj
 /URI (https\072\057\057www\056linkedin\056com\057in\057imen\055gharbi\055a559653aa)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 341.46135 769.1826 429.01955 779.8626 ]
+/Rect [ 304.30385 769.1826 391.86205 779.8626 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -63,38 +63,14 @@ endobj
 /URI (https\072\057\057github\056com\057imengharbi\055afk)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 436.28195 769.1826 527.78285 779.8626 ]
+/Rect [ 399.12445 769.1826 490.62535 779.8626 ]
 /Subtype /Link
 /Type /Annot
->>
-endobj
-7 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 325.07244 400.8946 374.04024 411.7946 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/URI (https\072\057\057youtu\056be\057YAdN7tZq8jc)
->>
->>
-endobj
-8 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 293.38844 266.5826 342.35624 277.4826 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/URI (https\072\057\057youtube\056com\057shorts\057IjHbZPycFhw)
->>
 >>
 endobj
 9 0 obj
 <<
-/Length 16237
+/Length 15825
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -120,10 +96,10 @@ q
 1 0 0 1 0 0 cm
 q
 .121569 .227451 .431373 RG
-n 172.6996 1.3795 m 294.5140 1.3795 l S
-n 301.7763 1.3795 m 389.3346 1.3795 l S
-n 396.5970 1.3795 m 488.0979 1.3795 l S
-BT 1 0 0 1 0 2.492 Tm 27.8077 0 Td 11.392 TL /F1 8.9 Tf 0 0 0 rg (Sousse, Tunisia | +216 93 663 518 | ) Tj .121569 .227451 .431373 rg (imen.gharbi@polytechnicien.tn) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .431373 rg (LinkedIn: Imen Gharbi) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .431373 rg (GitHub: imengharbi-afk) Tj T* -27.8077 0 Td ET
+n 135.5421 1.3795 m 257.3565 1.3795 l S
+n 264.6188 1.3795 m 352.1771 1.3795 l S
+n 359.4395 1.3795 m 450.9404 1.3795 l S
+BT 1 0 0 1 0 2.492 Tm 64.9652 0 Td 11.392 TL /F1 8.9 Tf 0 0 0 rg (Sousse, Tunisia | ) Tj .121569 .227451 .431373 rg (imen.gharbi@polytechnicien.tn) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .431373 rg (LinkedIn: Imen Gharbi) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .431373 rg (GitHub: imengharbi-afk) Tj T* -64.9652 0 Td ET
 Q
 Q
 q
@@ -149,7 +125,7 @@ Q
 q
 1 0 0 1 39.68504 705.3106 cm
 q
-BT 1 0 0 1 0 36.668 Tm 11.392 TL /F1 8.9 Tf 0 0 0 rg (Business Intelligence student at \311cole Polytechnique de Sousse \(graduating 2027\) who delivers data solutions end to end: an) Tj T* (Oracle + Power BI portfolio management system built during an internship at LEONI, an RFM customer-scoring dashboard for a) Tj T* (Fnac case, and a data warehouse with a full ETL pipeline. Solid in dashboards, KPIs and data modeling, and moving toward Data) Tj T* (Analytics and Data Engineering. ) Tj /F2 8.9 Tf (Seeking a final-year internship in 2027) Tj /F1 8.9 Tf ( in an international environment.) Tj T* ET
+BT 1 0 0 1 0 36.668 Tm 11.392 TL /F1 8.9 Tf 0 0 0 rg (Business Intelligence student at \311cole Polytechnique de Sousse \(graduating 2027\) who delivers data solutions end to end: an) Tj T* (Oracle + Power BI portfolio management system built during an internship at LEONI, an RFM customer-scoring dashboard for a) Tj T* (Fnac case, and a data warehouse with a full ETL pipeline. Solid in dashboards, KPIs and data modeling, with a growing interest in) Tj T* (Data Engineering and AI applications. ) Tj /F2 8.9 Tf (Seeking a final-year internship in 2027 ) Tj /F1 8.9 Tf (in an international environment.) Tj T* ET
 Q
 Q
 q
@@ -757,8 +733,8 @@ Q
 Q
  
 
-q 0 0 0 rg BT /F1 8.90 Tf 320.12 402.89 Td (\267) Tj ET .121569 .227451 .431373 rg .121569 .227451 .431373 RG BT /F1 8.90 Tf 325.07 402.89 Td (Watch video) Tj ET .5 w 325.07 401.69 m 374.04 401.69 l S Q
-q 0 0 0 rg BT /F1 8.90 Tf 288.44 268.58 Td (\267) Tj ET .121569 .227451 .431373 rg .121569 .227451 .431373 RG BT /F1 8.90 Tf 293.39 268.58 Td (Watch video) Tj ET .5 w 293.39 267.38 m 342.36 267.38 l S Q
+
+
 
 endstream
 endobj
@@ -811,21 +787,21 @@ endobj
 endobj
 xref
 0 15
-0000000000 65535 f 
+0000000007 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
 0000000142 00000 n 
-0000000384 00000 n 
-0000000586 00000 n 
-0000000816 00000 n 
-0000001007 00000 n 
-0000001190 00000 n 
-0000001386 00000 n 
-0000017676 00000 n 
-0000017731 00000 n 
-0000017839 00000 n 
-0000017952 00000 n 
-0000018068 00000 n 
+0000000372 00000 n 
+0000000574 00000 n 
+0000000804 00000 n 
+0000000008 00001 f 
+0000000000 00001 f 
+0000000995 00000 n 
+0000016873 00000 n 
+0000016928 00000 n 
+0000017036 00000 n 
+0000017149 00000 n 
+0000017265 00000 n 
 trailer
 <<
 /Size 15
@@ -834,5 +810,5 @@ trailer
 /ID [ <7040771413b375bec146199fc3966bf0> <7040771413b375bec146199fc3966bf0> ]
 >>
 startxref
-18389
+17586
 %%EOF
