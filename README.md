@@ -24,4 +24,6 @@ Third-year Business Intelligence student at Polytech Sousse (Tunisia), with hand
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/imen-gharbi-a559653aa/)
+- **Email:** [imen.gharbi@polytechnicien.tn](mailto:imen.gharbi@polytechnicien.tn)
+- **LinkedIn:** [Imen Gharbi](https://www.linkedin.com/in/imen-gharbi-a559653aa/)
+- **CV:** [View my CV (PDF)](./Imen_Gharbi_CV_EN.pdf)
